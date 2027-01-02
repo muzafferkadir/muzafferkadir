@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Muzaffer Kadir YILMAZ's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 274, Total Commits  (last year) : 4884, Total PRs: 640</desc>
+        <desc id="descId">Total Stars Earned: 274, Total Commits  (last year) : 4887, Total PRs: 640</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 34.18593254978806;
+        stroke-dashoffset: 34.185932093364116;
       }
     }
   
